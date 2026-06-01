@@ -1,0 +1,21 @@
+# Personal resume files — replace with your own
+master-resume.md
+shlomi-resume.docx
+*.docx
+
+# Real job applications — private
+applications/*/
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
